@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#ede7f6"/><stop offset="1" stop-color="#d1c4e9"/></linearGradient>
+    <linearGradient id="bot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#ede7f6"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="200" height="200" rx="20" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <rect x="76" y="30" width="48" height="115" rx="10" fill="url(#bot)" stroke="#b39ddb" stroke-width="0.8"/>
+    <rect x="86" y="14" width="28" height="20" rx="5" fill="#4527a0"/>
+    <ellipse cx="100" cy="12" rx="10" ry="8" fill="#311b92" opacity="0.8"/>
+    <rect x="80" y="46" width="40" height="46" rx="4" fill="#fff" stroke="#b39ddb" stroke-width="0.5"/>
+    <text x="100" y="60" text-anchor="middle" fill="#311b92" font-family="Arial" font-size="9" font-weight="bold">FENISTIL</text>
+    <text x="100" y="73" text-anchor="middle" fill="#4527a0" font-family="Arial" font-size="7">bolalar</text>
+    <text x="100" y="85" text-anchor="middle" fill="#311b92" font-family="Arial" font-size="7">tomchisi</text>
+    <path d="M100 120 L104 130 Q104 134 100 134 Q96 134 96 130Z" fill="#7e57c2" opacity="0.5"/>
+  </g>
+  <text x="100" y="172" text-anchor="middle" fill="#311b92" font-family="Arial" font-size="9" font-weight="bold">Tomchi 20ml</text>
+</svg>

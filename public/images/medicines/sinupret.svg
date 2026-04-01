@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8f5e9"/><stop offset="1" stop-color="#c8e6c9"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.15"/></filter></defs>
+  <rect width="200" height="200" rx="24" fill="url(#bg)"/>
+  <g filter="url(#s)"><rect x="48" y="28" width="104" height="80" rx="8" fill="#fff" stroke="#43A047" stroke-width="1"/><rect x="48" y="28" width="104" height="22" rx="8" fill="#66BB6A" opacity="0.15"/><text x="100" y="44" text-anchor="middle" fill="#43A047" font-family="Arial" font-size="12" font-weight="bold">SINUPRET</text><path d="M70 72 C80 60 90 80 100 68 C110 56 120 76 130 64" fill="none" stroke="#66BB6A" stroke-width="2" opacity="0.4"/><text x="100" y="92" text-anchor="middle" fill="#43A047" font-family="Arial" font-size="9">tabletka</text></g>
+  <rect x="40" y="140" width="120" height="24" rx="6" fill="#43A047"/><text x="100" y="157" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12" font-weight="bold">SINUPRET</text>
+  <text x="100" y="180" text-anchor="middle" fill="#66BB6A" font-family="Arial" font-size="10">Sinusit uchun</text>
+</svg>

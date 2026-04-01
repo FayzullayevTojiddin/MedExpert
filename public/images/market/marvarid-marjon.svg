@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="20" fill="#fdf2e9"/>
+  <path d="M60 60 Q100 20 140 60 Q160 100 140 140 Q100 170 60 140 Q40 100 60 60Z" fill="none" stroke="#e8daef" stroke-width="2"/>
+  <circle cx="72" cy="65" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="95" cy="50" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="120" cy="55" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="138" cy="75" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="145" cy="100" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="138" cy="125" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="120" cy="145" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="95" cy="152" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="72" cy="142" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="58" cy="122" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="55" cy="98" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+  <circle cx="60" cy="78" r="8" fill="#f5eef8" stroke="#d2b4de" stroke-width="2"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#fff3e0"/><stop offset="1" stop-color="#ffe0b2"/></linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff8f0"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffcc80"/><stop offset="1" stop-color="#ffa726"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="200" height="200" rx="20" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <rect x="42" y="22" width="105" height="148" rx="6" fill="url(#box)" stroke="#ffcc80" stroke-width="0.8"/>
+    <rect x="147" y="28" width="16" height="142" rx="2" fill="url(#side)" opacity="0.7"/>
+  </g>
+  <rect x="42" y="22" width="105" height="32" rx="6" fill="#e65100"/>
+  <text x="94" y="37" text-anchor="middle" fill="#fff" font-family="Arial" font-size="7" font-weight="bold">SANOFI-AVENTIS</text>
+  <text x="94" y="46" text-anchor="middle" fill="#ffcc80" font-family="Arial" font-size="5">PHARMA</text>
+  <text x="94" y="74" text-anchor="middle" fill="#e65100" font-family="Arial" font-size="10" font-weight="bold">KLOPIDO</text>
+  <text x="94" y="90" text-anchor="middle" fill="#ef6c00" font-family="Arial" font-size="10" font-weight="bold">GREL</text>
+  <ellipse cx="94" cy="115" rx="16" ry="8" fill="#fff3e0" stroke="#ffcc80" stroke-width="0.8"/>
+  <rect x="55" y="148" width="78" height="16" rx="4" fill="#fff3e0"/>
+  <text x="94" y="160" text-anchor="middle" fill="#e65100" font-family="Arial" font-size="10" font-weight="bold">75mg • 28 tab</text>
+</svg>

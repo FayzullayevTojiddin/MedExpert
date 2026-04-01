@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#fbe9e7"/><stop offset="1" stop-color="#ffccbc"/></linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ffccbc"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="200" height="200" rx="20" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Tyubik qopqog'i -->
+    <rect x="90" y="12" width="20" height="22" rx="4" fill="#d84315"/>
+    <!-- Tyubik uchi -->
+    <circle cx="100" cy="10" r="6" fill="#bf360c"/>
+    <!-- Tyubik tanasi -->
+    <rect x="58" y="34" width="84" height="110" rx="16" fill="url(#tube)" stroke="#ffab91" stroke-width="0.8"/>
+    <!-- Burmalar tepada -->
+    <path d="M62 38 Q100 30 138 38" fill="none" stroke="#ffab91" stroke-width="0.5" opacity="0.5"/>
+    <path d="M64 42 Q100 35 136 42" fill="none" stroke="#ffab91" stroke-width="0.5" opacity="0.3"/>
+    <!-- Etiketka -->
+    <rect x="64" y="52" width="72" height="55" rx="4" fill="#fff" stroke="#ffab91" stroke-width="0.5"/>
+    <text x="100" y="66" text-anchor="middle" fill="#bf360c" font-family="Arial" font-size="7" font-weight="bold">GIDRO</text>
+    <text x="100" y="78" text-anchor="middle" fill="#d84315" font-family="Arial" font-size="7" font-weight="bold">KORTIZON</text>
+    <text x="100" y="94" text-anchor="middle" fill="#e64a19" font-family="Arial" font-size="14" font-weight="bold">1%</text>
+    <text x="100" y="104" text-anchor="middle" fill="#bf360c" font-family="Arial" font-size="6">krem</text>
+    <!-- Pastki qism -->
+    <rect x="62" y="130" width="76" height="10" rx="3" fill="#ffab91" opacity="0.3"/>
+  </g>
+  <text x="100" y="170" text-anchor="middle" fill="#bf360c" font-family="Arial" font-size="9" font-weight="bold">Krem 15g</text>
+</svg>

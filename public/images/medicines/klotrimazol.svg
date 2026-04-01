@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#e0f2f1"/><stop offset="1" stop-color="#b2dfdb"/></linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b2dfdb"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="200" height="200" rx="20" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <rect x="90" y="12" width="20" height="22" rx="4" fill="#00695c"/>
+    <circle cx="100" cy="10" r="6" fill="#004d40"/>
+    <rect x="58" y="34" width="84" height="110" rx="16" fill="url(#tube)" stroke="#80cbc4" stroke-width="0.8"/>
+    <path d="M62 38 Q100 30 138 38" fill="none" stroke="#80cbc4" stroke-width="0.5" opacity="0.5"/>
+    <rect x="64" y="52" width="72" height="55" rx="4" fill="#fff" stroke="#80cbc4" stroke-width="0.5"/>
+    <text x="100" y="66" text-anchor="middle" fill="#004d40" font-family="Arial" font-size="7" font-weight="bold">KLOTRI</text>
+    <text x="100" y="78" text-anchor="middle" fill="#00695c" font-family="Arial" font-size="7" font-weight="bold">MAZOL</text>
+    <text x="100" y="94" text-anchor="middle" fill="#00897b" font-family="Arial" font-size="14" font-weight="bold">1%</text>
+    <text x="100" y="104" text-anchor="middle" fill="#004d40" font-family="Arial" font-size="6">krem</text>
+    <rect x="62" y="130" width="76" height="10" rx="3" fill="#80cbc4" opacity="0.3"/>
+  </g>
+  <text x="100" y="170" text-anchor="middle" fill="#004d40" font-family="Arial" font-size="9" font-weight="bold">Krem 20g</text>
+</svg>

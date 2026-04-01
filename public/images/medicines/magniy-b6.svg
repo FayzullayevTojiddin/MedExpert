@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#e0f2f1"/><stop offset="1" stop-color="#b2dfdb"/></linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#f5faf9"/><stop offset="1" stop-color="#e8f5e9"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c8e6c9"/><stop offset="1" stop-color="#a5d6a7"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="200" height="200" rx="20" fill="url(#bg)"/>
+  <!-- Quti asosiy yuz -->
+  <g filter="url(#sh)">
+    <rect x="42" y="22" width="105" height="148" rx="6" fill="url(#box)" stroke="#a5d6a7" stroke-width="0.8"/>
+    <!-- Quti yon tomoni (3D effekt) -->
+    <rect x="147" y="28" width="16" height="142" rx="2" fill="url(#side)" opacity="0.7"/>
+    <line x1="147" y1="28" x2="147" y2="170" stroke="#81c784" stroke-width="0.5"/>
+  </g>
+  <!-- Brend chizig'i tepada -->
+  <rect x="42" y="22" width="105" height="32" rx="6" fill="#00897B"/>
+  <rect x="42" y="48" width="105" height="6" fill="#00695C" opacity="0.5"/>
+  <!-- Brend yozuvi -->
+  <text x="94" y="37" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="bold" letter-spacing="1">SANOFI</text>
+  <text x="94" y="46" text-anchor="middle" fill="#b2dfdb" font-family="Arial" font-size="6">PHARMA</text>
+  <!-- Dori nomi -->
+  <text x="94" y="78" text-anchor="middle" fill="#00695C" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="bold">Mg</text>
+  <text x="94" y="100" text-anchor="middle" fill="#00897B" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold">B6</text>
+  <!-- Tabletka rasmi -->
+  <ellipse cx="78" cy="125" rx="14" ry="7" fill="#e0f2f1" stroke="#80cbc4" stroke-width="0.8"/>
+  <line x1="78" y1="118" x2="78" y2="132" stroke="#80cbc4" stroke-width="0.6" stroke-dasharray="2,2"/>
+  <ellipse cx="110" cy="128" rx="12" ry="6" fill="#e0f2f1" stroke="#80cbc4" stroke-width="0.8"/>
+  <!-- Dozaj -->
+  <rect x="55" y="142" width="78" height="18" rx="4" fill="#e0f2f1"/>
+  <text x="94" y="155" text-anchor="middle" fill="#00695C" font-family="Arial" font-size="10" font-weight="bold">48mg • 50 tab</text>
+  <!-- Pastki chiziq -->
+  <rect x="42" y="162" width="105" height="8" rx="2" fill="#00897B" opacity="0.3"/>
+</svg>

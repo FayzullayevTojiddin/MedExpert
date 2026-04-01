@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#eceff1"/><stop offset="1" stop-color="#cfd8dc"/></linearGradient>
+    <linearGradient id="bot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#eceff1"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="200" height="200" rx="20" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <rect x="86" y="12" width="28" height="15" rx="4" fill="#37474f"/>
+    <rect x="96" y="6" width="8" height="10" rx="2" fill="#263238"/>
+    <rect x="110" y="18" width="18" height="8" rx="3" fill="#263238"/>
+    <rect x="76" y="27" width="48" height="130" rx="10" fill="url(#bot)" stroke="#b0bec5" stroke-width="0.8"/>
+    <rect x="80" y="42" width="40" height="50" rx="4" fill="#fff" stroke="#b0bec5" stroke-width="0.5"/>
+    <text x="100" y="56" text-anchor="middle" fill="#263238" font-family="Arial" font-size="7" font-weight="bold">MIRAMISTIN</text>
+    <text x="100" y="70" text-anchor="middle" fill="#455a64" font-family="Arial" font-size="6">antiseptik</text>
+    <text x="100" y="84" text-anchor="middle" fill="#263238" font-family="Arial" font-size="7">tomoq spreysi</text>
+    <line x1="128" y1="22" x2="140" y2="16" stroke="#b0bec5" stroke-width="1" opacity="0.4"/>
+    <line x1="128" y1="22" x2="142" y2="22" stroke="#b0bec5" stroke-width="1" opacity="0.4"/>
+    <line x1="128" y1="22" x2="140" y2="28" stroke="#b0bec5" stroke-width="1" opacity="0.4"/>
+  </g>
+  <text x="100" y="178" text-anchor="middle" fill="#263238" font-family="Arial" font-size="9" font-weight="bold">Sprey 50ml</text>
+</svg>

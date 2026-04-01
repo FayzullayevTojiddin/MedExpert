@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#f3e5f5"/><stop offset="1" stop-color="#e1bee7"/></linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#faf0fc"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ce93d8"/><stop offset="1" stop-color="#ba68c8"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="200" height="200" rx="20" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <rect x="42" y="22" width="105" height="148" rx="6" fill="url(#box)" stroke="#ce93d8" stroke-width="0.8"/>
+    <rect x="147" y="28" width="16" height="142" rx="2" fill="url(#side)" opacity="0.7"/>
+  </g>
+  <rect x="42" y="22" width="105" height="32" rx="6" fill="#6a1b9a"/>
+  <text x="94" y="37" text-anchor="middle" fill="#fff" font-family="Arial" font-size="8" font-weight="bold">HEMOFARM</text>
+  <text x="94" y="46" text-anchor="middle" fill="#ce93d8" font-family="Arial" font-size="5">PHARMACEUTICAL</text>
+  <text x="94" y="78" text-anchor="middle" fill="#6a1b9a" font-family="Arial" font-size="13" font-weight="bold">ENALAPRIL</text>
+  <ellipse cx="94" cy="108" rx="16" ry="8" fill="#f3e5f5" stroke="#ce93d8" stroke-width="0.8"/>
+  <line x1="94" y1="100" x2="94" y2="116" stroke="#ce93d8" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <rect x="55" y="148" width="78" height="16" rx="4" fill="#f3e5f5"/>
+  <text x="94" y="160" text-anchor="middle" fill="#6a1b9a" font-family="Arial" font-size="10" font-weight="bold">10mg • 20 tab</text>
+</svg>
